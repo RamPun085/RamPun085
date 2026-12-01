@@ -1,64 +1,47 @@
-<!-- README.md for RamPun-magarlegend -->
-
-<h1 align="center">👋 Hi, I'm Ram Pun</h1>
-
-<h3 align="center">💻 IT Support Officer | Tech Enthusiast | Home Lab Tinkerer</h3>
-
-<p align="center">
-  📍 Thomastown, VIC | 📞 0423 809 451 | 📧 <a href="mailto:ram.pun085@gmail.com">ram.pun085@gmail.com</a><br/>
-  <a href="https://www.linkedin.com/in/ram-pun-au/" target="_blank">🔗 LinkedIn</a> • 
-  <a href="https://github.com/RamPun-magarlegend" target="_blank">💾 GitHub</a>
-</p>
-
+👋 Hi, I'm Ram Pun
+💻 IT Support & Systems Administration | Microsoft 365 · Intune · Entra ID · Active Directory | Home Lab Builder
+📍 Melbourne, VIC | 📧 ram.pun085@gmail.com
+🔗 LinkedIn • 💾 GitHub
 ---
-
-### 👨‍💻 Professional Summary
-
-Customer-focused **IT Support Officer** with 3+ years of experience in **Level 1/2 support** roles across clinical and research environment. Adept with **Microsoft 365**, **Windows Active Directory**, **Intune**, **remote support tools**, and **ITIL-aligned ITSM** practices.
-
-Always driven by curiosity, problem-solving, and delivering tech solutions that make users' lives easier. Currently running a **home lab** to simulate real-world IT service desk and network environments.
-
+👨‍💻 Professional Summary
+IT Support Officer with 3+ years of Level 1/2 support in clinical and research environments (Baker Heart & Diabetes Institute).
+Since Dec 2024 I've been building an enterprise-style home lab (on-prem + cloud) to run real admin work end to end: hybrid identity, endpoint management, patching, PKI, backup and security hardening.
 ---
-
-### 🛠️ Core Skills
-
-- 💽 Windows / macOS / iOS / Android Troubleshooting  
-- 🖥️ Active Directory | DNS | DHCP | GPO | File/Print Services  
-- ☁️ Microsoft 365 | Azure AD | Intune | SharePoint | Teams  
-- 🧰 Remote Support: TeamViewer, BeyondTrust, TightVNC  
-- 📝 Ticketing Systems: KACE, ServiceNow (exposure)  
-- 🙋 Strong Communication | Customer Service | Empathy | Accountability  
-
+🎓 Certifications
+AZ-800 / AZ-801: Windows Server Hybrid Administrator Associate
+MD-102: Endpoint Administrator Associate
+MS-102: Microsoft 365 Administrator Expert
+SC-300: Identity and Access Administrator Associate
 ---
-
-### 🧪 Home Lab Highlights
-
-- 🔧 Built and managed a small-scale **physical network** with **Ubiquiti** devices and servers  
-- 🧠 Simulated service desk scenarios with **Active Directory, DNS, DHCP, GPOs**  
-- 🛠️ Practiced remote troubleshooting for users/devices  
-- 📚 Created documentation simulating **helpdesk knowledge base** articles  
-- 🌐 Learning real-world **networking and system administration**  
-
+🛠️ Core Skills
+🪟 Endpoint: Intune (Windows, iOS, Android Enterprise, Linux), Autopilot, SCCM co-management, App Control for Business, security baselines, compliance & app protection policies
+🔐 Identity: Active Directory, Entra ID, Entra Connect (Seamless SSO), Conditional Access, LAPS, tiered admin model
+🖥️ Infrastructure: Windows Server, DNS/DHCP/GPO, DFS, AD CS (two-tier PKI), VMware vSphere, Veeam
+🩹 Patching: SCCM/WSUS rings, Windows Update for Business, Microsoft 365 Apps channels
+🛡️ Security: Defender for Business, Essential Eight, LDAP signing, Nessus
+📊 Monitoring & ITSM: PRTG, Splunk, KACE, ServiceNow
+🧾 Scripting: PowerShell, Bash, Python (Microsoft Graph), GitHub Actions (PSScriptAnalyzer)
 ---
-
-### 💼 Experience Snapshot
-
-**IT Support Officer** – *Baker Heart & Diabetes Institute*  
-🕒 *Jan 2022 – Jan 2025*  
-- Resolved 50+ weekly tickets using KACE  
-- Managed AD accounts, Intune policies, and device lifecycle  
-- Supported AV systems, Zoom, Teams, and scientific instruments  
-- Maintained documentation for Citrix, Intune, and printing setups
-
-**Volunteer IT Support** – *Baker Institute & Burnet Institute*  
-🕒 *Dec 2019–Mar 2020 & Jul 2021–Dec 2021*  
-- Assisted with device setups, AV systems, and ticket-based troubleshooting  
-- Used TeamViewer, TightVNC, and BeyondTrust for remote support  
-- Gained experience with ServiceNow and ITSM frameworks
-
+🧪 Home Lab Highlights
+🏗️ vSphere cluster (3 ESXi hosts + vCenter) on UniFi networking, backed up with Veeam to Synology NAS
+🏢 Hybrid identity: 2 domain controllers, Entra Connect with Seamless SSO, Conditional Access, break-glass accounts
+📱 Endpoint management: Intune + SCCM co-management, Autopilot, iOS (APNs), Android Enterprise (fully managed), Ubuntu enrolment
+🔒 Hardening: security baseline lifecycle (25H2 → 26H2), App Control for Business, Windows LAPS, AD CS ESC review
+📝 Runbooks & scripts: documented procedures and PowerShell automation kept in GitHub
 ---
-
-### 🎓 Education
-
-📘 **Master of Networking**  
-Melbourne Institute of Technology, VI
+💼 Experience Snapshot
+IT Support Officer – Baker Heart & Diabetes Institute
+🕒 Jan 2022 – Jan 2025
+Resolved 50+ tickets weekly using KACE
+Supported AD accounts, Intune-managed devices and device lifecycle
+Supported AV systems, Zoom, Teams and scientific instruments
+Maintained documentation for Citrix, Intune and printing setups
+Volunteer IT Support – Baker Institute & Burnet Institute
+🕒 Dec 2019 – Mar 2020 & Jul 2021 – Dec 2021
+Assisted with device setups, AV systems and ticket-based troubleshooting
+Used TeamViewer, TightVNC and BeyondTrust for remote support
+Gained experience with ServiceNow and ITSM frameworks
+---
+🎓 Education
+📘 Master of Networking (Cyber Security)
+Melbourne Institute of Technology, VIC
